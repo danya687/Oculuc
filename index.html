@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8" />
+   <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>test</title>
+</head>
+
+<body class="text-white relative text-lg">
+   <div class="container z-1 relative">
+      <header class="absolute top-12.5 left-0 w-full text-2xl">
+         <nav class="flex justify-between items-center">
+            <div class="flex items-center gap-39.5">
+               <a class="transition-transform hover:scale-110" href="#">
+                  <img src="./images/logo.svg" alt="Logo">
+               </a>
+               <ul class="flex items-center gap-10">
+                  <li class="header__menu-item">
+                     <a href="#" class="capitalize hover:text-blue-500">Apps and Games</a>
+                  </li>
+                  <li class="header__menu-item">
+                     <a href="#" class="capitalize hover:text-blue-500">Meta Quest</a>
+                  </li>
+                  <li class="header__menu-item">
+                     <a href="#" class="capitalize hover:text-blue-500">Support</a>
+                  </li>
+               </ul>
+            </div>
+            <div class="flex items-center gap-105">
+               <ul class="flex items-center">
+                  <li class="pl-1.5">
+                     <a class="hover:text-blue-500 hover:underline" href="#">Ua</a> /
+                  </li>
+                  <li class="pl-1.5">
+                     <a class="hover:text-blue-500 hover:underline text-blue-500" href="#">En</a>
+                  </li>
+               </ul>
+               <button class=" flex flex-col gap-2 w-12" type="button" aria-label="Menu">
+                  <span class="bg-white h-0.5"></span>
+                  <span class="bg-white h-0.5"></span>
+               </button>
+            </div>
+         </nav>
+      </header>
+
+      <main>
+         <section class="flex flex-col min-h-screen pt-39.5 pb-12.5 gap-10">
+            <div class="flex items-center my-auto">
+               <h1 class="font-bold text-[200px] leading-[0.8] text-shadow-[inset_0_0_20px_rgba(0,0,0,0.5)]">
+                  Oculus
+                  <span class="block ml-49.25">Meta 3</span>
+               </h1>
+               <p class="ml-1.5">Epic gaming just got bigger</p>
+               <p class="max-w-92 ml-auto text-right">
+                  Experience gaming, fitness and entertainment, including your favorite apps, like Facebook, Instagram
+                  and WhatsApp—all within headset.
+               </p>
+            </div>
+            <div class="flex items-end justify-between mt-auto mb-12.5">
+               <div class="flex items-start gap-20 capitalize">
+                  <dl class="">
+                     <dt class="font-semibold text-[64px] leading-17.5">120 Hz</dt>
+                     <dd>frame rate</dd>
+                  </dl>
+                  <dl class="hero__spec">
+                     <dt class="font-semibold text-[64px]">110 °</dt>
+                     <dd>Viewing angle</dd>
+                  </dl>
+                  <dl class="hero__spec">
+                     <dt class="font-semibold text-[64px]">12</dt>
+                     <dd class="text-[32px]">Months Warranty</dd>
+                  </dl>
+               </div>
+
+               <div class="flex items-end gap-8.25">
+                  <a class="explore" href="#">Explore</a>
+                  <div class=" relative size-80 rounded-[20px]" bq-glow="0 0 20px rgba(0, 130, 251, 0.5)"   >
+                     <canvas class="bg-transparent" id="hero-canvas" width="320" height="320"></canvas>
+                     <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+                        <img src="./images/oculus.png" alt="Oculus">
+                     </div>
+                     <button class="hero__box-btn hero__box-btn_first" type="button">
+                        <span class="flex items-center justify-center min-w-8.5  h-8.5 rounded-full bg-white bg-opacity-10 font-medium text-2xl">+</span>
+                        <span class="text-[13px] opacity-100 transition-opacity duration-700">Immersive 3D Audio</span>
+                     </button>
+                     <button class="hero__box-btn hero__box-btn_second" type="button">
+                        <span class="flex items-center justify-center min-w-8.5  h-8.5 rounded-full bg-white bg-opacity-10 font-medium text-2xl">+</span>
+                        <span class="hero__box-text">Dual RGB Camera</span>
+                     </button>
+                  </div>
+               </div>
+
+            </div>
+         </section>
+
+      </main>
+   </div>
+
+
+
+
+   <div class="-z-1 fixed inset-0 overflow-hidden">
+      <video class="w-full h-full object-cover" loop muted autoplay playsinline poster="./images/bg.jpg">
+         <source src="./images/video.mp4" type="video/mp4">
+         <source src="./images/video.webm" type="video/webm">
+      </video>
+   </div>
+   <header class="pt-12.5">
+      <div class="container">
+         <nav>
+            <a href="/" class="logo">test</a>
+            <ul class="flex items-center gap-10 ">
+               <li><a href="kevmowet"></a></li>
+               <li><a href="tbw"></a></li>
+               <li><a href="wrbgvtr"></a></li>
+            </ul>
+         </nav>
+      </div>
+   </header>
+
+
+   <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta http-equiv="X-UA-Compatible" content="ie=edge">
+   <title>Document</title>
+   <link rel="stylesheet" href="css/style.css">
+   <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+   <div class="container">
+      <header class="header">
+         <nav class="header__nav">
+            <div class="header__left">
+               <a class="header__logo" href="#">
+                  <img src="./images/logo.svg" alt="Logo">
+               </a>
+               <ul class="header__menu">
+                  <li class="header__menu-item">
+                     <a href="#" class="header__menu-link">Apps and Games</a>
+                  </li>
+                  <li class="header__menu-item">
+                     <a href="#" class="header__menu-link">Meta Quest</a>
+                  </li>
+                  <li class="header__menu-item">
+                     <a href="#" class="header__menu-link">Support</a>
+                  </li>
+               </ul>
+            </div>
+            <div class="header__right">
+               <ul class="header__lang">
+                  <li class="header__lang-item">
+                     <a class="header__lang-link" href="#">Ua</a> /
+                  </li>
+                  <li class="header__lang-item">
+                     <a class="header__lang-link header__lang-link_acitve" href="#">En</a>
+                  </li>
+               </ul>
+               <button class="header__btn">
+                  <span></span>
+                  <span></span>
+               </button>
+            </div>
+         </nav>
+      </header>
+
+      <main>
+         <section class="hero">
+            <div class="hero__top">
+               <h1 class="hero__title">
+                  Oculus
+                  <span>Meta 3</span>
+               </h1>
+               <p class="hero__slogan">Epic gaming just got bigger</p>
+               <p class="hero__text">
+                  Experience gaming, fitness and entertainment, including your favorite apps, like Facebook, Instagram and WhatsApp—all within headset.
+               </p>
+            </div>
+            <div class="hero__bottom">
+               <div class="hero__specs">
+                  <dl class="hero__spec">
+                     <dt>120 Hz</dt>
+                     <dd>frame rate</dd>
+                  </dl>
+                  <dl class="hero__spec">
+                     <dt>110 °</dt>
+                     <dd>Viewing angle</dd>
+                  </dl>
+                  <dl class="hero__spec">
+                     <dt>12</dt>
+                     <dd>Months Warranty</dd>
+                  </dl>
+               </div>
+
+               <div class="hero__explore">
+                  <a class="hero__explore-link" href="#">Explore</a>
+                  <div class="hero__box">
+                     <canvas class="hero__canvas" id="hero-canvas" width="320" height="320"></canvas>
+                     <div class="hero__box-image">
+                        <img src="./images/oculus.png" alt="Oculus">
+                     </div>
+                     <button class="hero__box-btn hero__box-btn_first" type="button">
+                        <span class="hero__box-plus">+</span>
+                        <span class="hero__box-text">Immersive 3D Audio</span>
+                     </button>
+                     <button class="hero__box-btn hero__box-btn_second" type="button">
+                        <span class="hero__box-plus">+</span>
+                        <span class="hero__box-text">Dual RGB Camera</span>
+                     </button>
+                  </div>
+               </div>
+
+            </div>
+         </section>
+
+      </main>
+   </div>
+
+
+
+
+   <div class="bg-video">
+      <video loop muted autoplay playsinline poster="./images/bg.jpg">
+         <source src="./images/video.mp4" type="video/mp4">
+         <source src="./images/video.webm" type="video/webm">
+      </video>
+   </div>
+
+</body>
+
+</html>
